@@ -4,7 +4,7 @@
 			"blockMagic" : {
 				"type" : "BLOCK_MAGIC_BELOW",
 				"val" : 2,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "BATTLE_WIDE"
 			}
 		},
